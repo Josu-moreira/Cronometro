@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="Stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+
+<br>
+<header>
+    <h1>Cronômetro</h1>
+</header>
+
+<main>
+    <div id="inputs">
+        <label for="horasInput"></label>
+        <input type="number" max="24" min="0" oninput="if(this.value > 24) this.value = 0;" id="horasInput">
+        <label for="minutosInput">:</label>
+        <input type="number" max="59" min="0" oninput="if(this.value > 59) this.value = 0;" id="minutosInput">
+        <label for="segundosInput">:</label>
+        <input type="number" max="59" min="0" oninput="if(this.value > 59) this.value = 0;" id="segundosInput">
+    </div>
+
+    <p id="cronometro"></p>
+
+
+    <div class="buttons">
+        <button id="iniciar">Iniciar</button>
+        <button id="parar">Parar</button>
+        <button id="continuar">Continuar</button>
+        <button id="resetar">Resetar</button>
+    </div>
+
+
+</main>
+
+<script src="./main.js"></script>
+</body>
+
+</html>
